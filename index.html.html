@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apologize — официальный сайт</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background: linear-gradient(270deg, #050505, #151515, #0a0a0a);
+    background-size: 600% 600%;
+    animation: gradientMove 18s ease infinite;
+    overflow-x: hidden;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* затемнение */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top, rgba(255,255,255,0.06), rgba(0,0,0,0.9));
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* canvas */
+canvas {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+}
+
+/* контент */
+.header, .content, .footer {
+    position: relative;
+    z-index: 2;
+}
+
+/* glitch */
+.glitch {
+    position: relative;
+    font-size: 44px;
+    text-transform: uppercase;
+}
+
+.glitch::before,
+.glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    width: 100%;
+}
+
+.glitch::before {
+    color: #ff00ff;
+    animation: glitchTop 2s infinite linear alternate-reverse;
+}
+
+.glitch::after {
+    color: #00ffff;
+    animation: glitchBottom 1.5s infinite linear alternate-reverse;
+}
+
+@keyframes glitchTop {
+    0% { clip-path: inset(0 0 70% 0); transform: translate(-2px,-2px); }
+    100% { clip-path: inset(60% 0 0 0); transform: translate(2px,2px); }
+}
+
+@keyframes glitchBottom {
+    0% { clip-path: inset(70% 0 0 0); transform: translate(2px,-2px); }
+    100% { clip-path: inset(0 0 60% 0); transform: translate(-2px,2px); }
+}
+
+/* header */
+.header {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.header img {
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0 0 40px rgba(255,255,255,0.3);
+    animation: pulse 2.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* кнопка */
+.ym-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 30px;
+    background: #ffcc00;
+    color: #000;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.ym-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #ffcc00;
+}
+
+/* content */
+.content {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.track {
+    margin-bottom: 40px;
+}
+
+.footer {
+    text-align: center;
+    padding: 30px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+<div class="overlay"></div>
+
+<div class="header">
+    <img src="https://sun9-85.userapi.com/s/v1/ig2/tlN3_muI_x-9uQKQnNASCnh9XNHO-ZmLckuuOF2RB4dzkwCkeMTHfyaX2qap3hepK0HOUcTVinR-jOhr_pKRI-bX.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1920x2560&from=bu&cs=1920x0" alt="Apologize">
+    <h1 class="glitch" data-text="Apologize">Apologize</h1>
+    <p>Рэп-исполнитель</p>
+
+    <a class="ym-btn" href="https://music.yandex.ru/artist/9468641" target="_blank">
+        🎧 Яндекс Музыка
+    </a>
+</div>
+
+<div class="content">
+
+<h2>Треки</h2>
+
+<div class="track">
+<iframe frameborder="0" allow="clipboard-write" style="border:none;width:100%;height:244px;"
+src="https://music.yandex.ru/iframe/album/39102234/track/144970871"></iframe>
+</div>
+
+<div class="track">
+<iframe frameborder="0" allow="clipboard-write" style="border:none;width:100%;height:244px;"
+src="https://music.yandex.ru/iframe/album/39102234/track/144970878"></iframe>
+</div>
+
+<div class="track">
+<iframe frameborder="0" allow="clipboard-write" style="border:none;width:100%;height:244px;"
+src="https://music.yandex.ru/iframe/album/39102234/track/144970875"></iframe>
+</div>
+
+<div class="track">
+<iframe frameborder="0" allow="clipboard-write" style="border:none;width:100%;height:244px;"
+src="https://music.yandex.ru/iframe/album/37303573/track/140755002"></iframe>
+</div>
+
+<div class="track">
+<iframe frameborder="0" allow="clipboard-write" style="border:none;width:100%;height:244px;"
+src="https://music.yandex.ru/iframe/album/37209864/track/140545079"></iframe>
+</div>
+
+<div class="track">
+<iframe frameborder="0" allow="clipboard-write" style="border:none;width:100%;height:244px;"
+src="https://music.yandex.ru/iframe/album/38029584/track/142443454"></iframe>
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 Apologize
+</div>
+
+<script>
+const canvas = document.getElementById('bg');
+const ctx = canvas.getContext('2d');
+
+function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener('resize', resize);
+
+let particles = [];
+for (let i = 0; i < 160; i++) {
+    particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2,
+        dx: (Math.random() - 0.5) * 0.6,
+        dy: (Math.random() - 0.5) * 0.6
+    });
+}
+
+let beat = 0;
+
+function animate() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    beat += 0.05;
+    let pulse = Math.abs(Math.sin(beat)) * 1.5;
+
+    particles.forEach(p => {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r + pulse, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255,255,255,${0.25 + pulse/5})`;
+        ctx.fill();
+
+        p.x += p.dx * (1 + pulse);
+        p.y += p.dy * (1 + pulse);
+
+        if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+    });
+
+    requestAnimationFrame(animate);
+}
+animate();
+</script>
+
+</body>
+</html>
